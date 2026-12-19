@@ -1,0 +1,6 @@
+﻿對象,type,next_rhr_count,next_rhr_mean,next_bb_morning_count,next_bb_morning_mean,next_stress_mean_count,next_stress_mean_mean,today_rhr_count,today_rhr_mean,next_sleep_h_count,next_sleep_h_mean
+b2ce,CYCLING,70.0,63.09,70.0,39.84,70.0,33.38,71.0,63.07,68.0,5.22
+b2ce,INDOOR_CARDIO,8.0,62.38,8.0,49.25,8.0,28.16,8.0,60.75,8.0,5.03
+b2ce,WALKING,3.0,63.33,3.0,37.33,3.0,30.35,3.0,63.33,3.0,4.94
+其他人的騎乘日,CYCLING,5.0,51.6,5.0,87.2,5.0,23.69,7.0,52.43,5.0,6.58
+b2ce 以外全部,全部,181.0,56.56,179.0,72.86,185.0,34.23,213.0,57.66,141.0,6.67
