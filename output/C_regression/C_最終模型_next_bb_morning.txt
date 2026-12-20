@@ -1,0 +1,48 @@
+隔天上午 body battery(越高越好)
+最終模型:M3 +類型×時長
+公式:next_bb_morning ~ C(etype, Treatment(reference="WALKING")) + dur_c + avg_hr + today_stress + C(weekday) + next_exercise + C(etype, Treatment(reference="WALKING")):dur_c
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        next_bb_morning   R-squared:                       0.418
+Model:                            OLS   Adj. R-squared:                  0.375
+Method:                 Least Squares   F-statistic:                     9.618
+Date:                Mon, 21 Dec 2026   Prob (F-statistic):           7.07e-20
+Time:                        00:01:10   Log-Likelihood:                -1114.6
+No. Observations:                 260   AIC:                             2267.
+Df Residuals:                     241   BIC:                             2335.
+Df Model:                          18                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================================================================
+                                                                          coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                              74.7999     10.825      6.910      0.000      53.475      96.125
+C(etype, Treatment(reference="WALKING"))[T.CYCLING]                   -26.7022      4.154     -6.429      0.000     -34.884     -18.520
+C(etype, Treatment(reference="WALKING"))[T.INDOOR_CARDIO]             -11.4867      5.147     -2.232      0.027     -21.625      -1.348
+C(etype, Treatment(reference="WALKING"))[T.RUNNING]                    -3.0584      5.778     -0.529      0.597     -14.441       8.324
+C(etype, Treatment(reference="WALKING"))[T.STRENGTH_TRAINING]          -5.5143      3.962     -1.392      0.165     -13.318       2.290
+C(weekday)[T.1]                                                        -3.0146      4.238     -0.711      0.478     -11.364       5.334
+C(weekday)[T.2]                                                        -3.1177      4.039     -0.772      0.441     -11.073       4.838
+C(weekday)[T.3]                                                         0.5796      4.470      0.130      0.897      -8.226       9.385
+C(weekday)[T.4]                                                         4.4574      4.482      0.995      0.321      -4.371      13.286
+C(weekday)[T.5]                                                        -4.8720      4.520     -1.078      0.282     -13.775       4.031
+C(weekday)[T.6]                                                         6.7148      4.220      1.591      0.113      -1.599      15.028
+dur_c                                                                  -0.0625      0.111     -0.562      0.575      -0.282       0.157
+C(etype, Treatment(reference="WALKING"))[T.CYCLING]:dur_c               0.4523      0.190      2.382      0.018       0.078       0.826
+C(etype, Treatment(reference="WALKING"))[T.INDOOR_CARDIO]:dur_c         0.4225      0.225      1.876      0.062      -0.021       0.866
+C(etype, Treatment(reference="WALKING"))[T.RUNNING]:dur_c              -0.1309      0.234     -0.559      0.577      -0.592       0.331
+C(etype, Treatment(reference="WALKING"))[T.STRENGTH_TRAINING]:dur_c     0.0024      0.184      0.013      0.990      -0.361       0.366
+avg_hr                                                                  0.1318      0.095      1.390      0.166      -0.055       0.319
+today_stress                                                           -0.4300      0.130     -3.298      0.001      -0.687      -0.173
+next_exercise                                                           0.1086      2.579      0.042      0.966      -4.971       5.188
+==============================================================================
+Omnibus:                        7.839   Durbin-Watson:                   2.063
+Prob(Omnibus):                  0.020   Jarque-Bera (JB):                7.913
+Skew:                          -0.352   Prob(JB):                       0.0191
+Kurtosis:                       3.486   Cond. No.                     1.26e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.26e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
