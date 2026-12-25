@@ -8,3 +8,7 @@ __pycache__/
 # 原始手環資料(含他人健康資料,且單檔超過 GitHub 100 MB 上限)與課程教材,不進版本控制
 data/
 教材/
+.DS_Store
+.venv/
+venv/
+.env
