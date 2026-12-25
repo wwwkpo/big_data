@@ -7,8 +7,8 @@
 Dep. Variable:       next_stress_mean   R-squared:                       0.343
 Model:                            OLS   Adj. R-squared:                  0.306
 Method:                 Least Squares   F-statistic:                     9.347
-Date:                Mon, 21 Dec 2026   Prob (F-statistic):           1.54e-16
-Time:                        00:01:10   Log-Likelihood:                -932.00
+Date:                Fri, 25 Dec 2026   Prob (F-statistic):           1.54e-16
+Time:                        20:39:18   Log-Likelihood:                -932.00
 No. Observations:                 266   AIC:                             1894.
 Df Residuals:                     251   BIC:                             1948.
 Df Model:                          14                                         

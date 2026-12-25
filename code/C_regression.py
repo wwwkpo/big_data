@@ -38,10 +38,10 @@ MAIN_YS = {
     "next_bb_morning":  "隔天上午 body battery(越高越好)",
     "next_stress_mean": "隔天平均壓力(越高越差)",
 }
-# 當天基準值:pairs.csv 沒有 today_bb,body battery 以當天壓力代替(組內需確認)
+# 當天基準值:各 Y 用運動當天的同一指標(body battery 見決策紀錄 D15)
 BASELINE = {
     "next_rhr": "today_rhr",
-    "next_bb_morning": "today_stress",
+    "next_bb_morning": "today_bb",
     "next_stress_mean": "today_stress",
 }
 T = 'C(etype, Treatment(reference="WALKING"))'   # 參照組:強度最低的步行

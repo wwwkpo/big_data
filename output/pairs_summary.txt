@@ -25,6 +25,7 @@ next_sleep_h        0.315
 today_rhr           0.081
 today_steps         0.012
 today_stress        0.059
+today_bb            0.159
 
 描述統計:
                   count    mean     std    min     25%     50%     75%      max

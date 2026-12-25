@@ -1,43 +1,43 @@
 ﻿Y,變數,VIF
 next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.CYCLING]",2.436332349650506
-next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.INDOOR_CARDIO]",2.3358706597512513
+next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.INDOOR_CARDIO]",2.3358706597512517
 next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.RUNNING]",3.696997848662552
-next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.STRENGTH_TRAINING]",2.1154775121673786
-next_rhr,C(weekday)[T.1],1.7462680060873743
+next_rhr,"C(etype, Treatment(reference=""WALKING""))[T.STRENGTH_TRAINING]",2.115477512167378
+next_rhr,C(weekday)[T.1],1.7462680060873748
 next_rhr,C(weekday)[T.2],1.811413877304326
-next_rhr,C(weekday)[T.3],1.6288247444115043
+next_rhr,C(weekday)[T.3],1.628824744411504
 next_rhr,C(weekday)[T.4],1.62952402206293
 next_rhr,C(weekday)[T.5],1.7330335959333283
 next_rhr,C(weekday)[T.6],1.7986752004122655
-next_rhr,dur_c,1.30414035002075
+next_rhr,dur_c,1.3041403500207502
 next_rhr,avg_hr,2.8103601705741132
-next_rhr,today_rhr,1.4497464028794498
+next_rhr,today_rhr,1.4497464028794496
 next_rhr,next_exercise,1.2623710507958503
-next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.CYCLING]",2.409525566682206
-next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.INDOOR_CARDIO]",2.4106619748647526
-next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.RUNNING]",3.7656654205707265
-next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.STRENGTH_TRAINING]",2.0066650415847165
-next_bb_morning,C(weekday)[T.1],1.6955246881536166
-next_bb_morning,C(weekday)[T.2],1.7967564340608568
-next_bb_morning,C(weekday)[T.3],1.6400890112305626
-next_bb_morning,C(weekday)[T.4],1.608082960872846
-next_bb_morning,C(weekday)[T.5],1.736833610592299
-next_bb_morning,C(weekday)[T.6],1.8059167542844323
-next_bb_morning,dur_c,1.3026347425306701
-next_bb_morning,avg_hr,2.8939183458209197
-next_bb_morning,today_stress,1.155661248923766
-next_bb_morning,next_exercise,1.2731237251204275
+next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.CYCLING]",2.953476920673165
+next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.INDOOR_CARDIO]",2.3067790617384847
+next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.RUNNING]",3.722781655774834
+next_bb_morning,"C(etype, Treatment(reference=""WALKING""))[T.STRENGTH_TRAINING]",1.9717729594688267
+next_bb_morning,C(weekday)[T.1],1.6784776544003603
+next_bb_morning,C(weekday)[T.2],1.832622758891925
+next_bb_morning,C(weekday)[T.3],1.6297639052283581
+next_bb_morning,C(weekday)[T.4],1.6229768389136003
+next_bb_morning,C(weekday)[T.5],1.764781653329844
+next_bb_morning,C(weekday)[T.6],1.7972989473843328
+next_bb_morning,dur_c,1.2851044670930027
+next_bb_morning,avg_hr,2.8448826710345343
+next_bb_morning,today_bb,1.6501447675901448
+next_bb_morning,next_exercise,1.2636821473325215
 next_stress_mean,"C(etype, Treatment(reference=""WALKING""))[T.CYCLING]",2.3886324067921203
 next_stress_mean,"C(etype, Treatment(reference=""WALKING""))[T.INDOOR_CARDIO]",2.3835941482966536
 next_stress_mean,"C(etype, Treatment(reference=""WALKING""))[T.RUNNING]",3.804288908147808
 next_stress_mean,"C(etype, Treatment(reference=""WALKING""))[T.STRENGTH_TRAINING]",2.0336552627367097
 next_stress_mean,C(weekday)[T.1],1.755309611031512
 next_stress_mean,C(weekday)[T.2],1.8269406665892416
-next_stress_mean,C(weekday)[T.3],1.6412338658590793
+next_stress_mean,C(weekday)[T.3],1.6412338658590797
 next_stress_mean,C(weekday)[T.4],1.6112171053260769
 next_stress_mean,C(weekday)[T.5],1.7600169641749377
-next_stress_mean,C(weekday)[T.6],1.8107911239717658
-next_stress_mean,dur_c,1.299025716647303
+next_stress_mean,C(weekday)[T.6],1.810791123971765
+next_stress_mean,dur_c,1.2990257166473032
 next_stress_mean,avg_hr,2.881145206451601
-next_stress_mean,today_stress,1.1489918706222064
+next_stress_mean,today_stress,1.1489918706222066
 next_stress_mean,next_exercise,1.2652852077646426

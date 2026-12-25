@@ -1,5 +1,5 @@
 """建立「當天運動 -> 隔天恢復」配對表 pairs.csv。
-所有規則對應《資料處理決策紀錄.md》(D1-D14)。
+所有規則對應《資料處理決策紀錄.md》(D1-D15)。
 
 用法(任何位置皆可):  python code/build_pairs.py
 輸出: output/pairs.csv, output/pairs_summary.txt
@@ -84,10 +84,12 @@ rec["day"] = rec.day - pd.Timedelta(days=1)                                     
 rec = rec.add_prefix("next_").rename(columns={"next_id": "id", "next_day": "day"})
 base = d.rename(columns={"rhr": "today_rhr", "steps": "today_steps"})
 today_st = st.rename(columns={"stress_mean": "today_stress"})
+today_bb = bb.rename(columns={"bb_morning": "today_bb"})                             # D15 運動當天,定義同 D7
 
 p = (s.merge(rec, on=["id", "day"], how="left")
       .merge(base, on=["id", "day"], how="left")
-      .merge(today_st, on=["id", "day"], how="left"))
+      .merge(today_st, on=["id", "day"], how="left")
+      .merge(today_bb, on=["id", "day"], how="left"))
 
 # D13-5 隔天睡眠分期失敗(只有淺睡,深睡與 REM 皆 0)整列剔除
 n0 = len(p)
@@ -102,7 +104,7 @@ p = p.merge(nd, on=["id", "day"], how="left"); p["next_exercise"] = p.next_exerc
 
 cols = ["id", "day", "type", "dur_min", "avg_hr", "kcal", "source", "n_sessions_day", "mixed_day",
         "next_rhr", "next_steps", "next_sleep_h", "next_deep_pct", "next_bb_morning", "next_stress_mean",
-        "today_rhr", "today_steps", "today_stress", "weekday", "next_exercise"]
+        "today_rhr", "today_steps", "today_stress", "today_bb", "weekday", "next_exercise"]
 p = p[cols].sort_values(["day", "id"]).reset_index(drop=True)
 p.to_csv(OUT / "pairs.csv", index=False, encoding="utf-8-sig")
 
@@ -117,7 +119,7 @@ t = pd.DataFrame({"人天": gt.size(), "人數": gt.id.nunique(),
 for y in Y: t[y.replace("next_", "") + "有值"] = gt[y].apply(lambda x: int(x.notna().sum()))
 note(t.to_string())
 note("")
-note("各欄位缺值比例:\n" + p[Y + ["today_rhr", "today_steps", "today_stress"]].isna().mean().round(3).to_string())
+note("各欄位缺值比例:\n" + p[Y + ["today_rhr", "today_steps", "today_stress", "today_bb"]].isna().mean().round(3).to_string())
 note("")
 note("描述統計:\n" + p[Y + ["dur_min", "avg_hr", "kcal"]].describe().T.round(2).to_string())
 (OUT / "pairs_summary.txt").write_text("\n".join(log), encoding="utf-8")

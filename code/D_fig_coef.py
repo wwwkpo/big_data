@@ -18,7 +18,7 @@ OUT = Path(__file__).resolve().parent.parent / "output" / "D_robustness"
 FONTS = ["PingFang TC", "Microsoft JhengHei", "Heiti TC", "Noto Sans CJK TC"]
 installed = {f.name for f in fm.fontManager.ttflist}
 plt.rcParams.update({
-    "font.family": [f for f in FONTS if f in installed][:1] or ["sans-serif"],
+    "font.family": [f for f in FONTS if f in installed][:1] + ["DejaVu Sans"],   # 後者補中文字型缺的 − 與 ≥
     "axes.unicode_minus": False,
 })
 SIG, NS, INK, INK2, GRID, BAND = "#257de0", "#767676", "#191919", "#666666", "#e6e6e6", "#f4f4f4"
@@ -60,7 +60,7 @@ for i, (y, yname, unit) in enumerate(YS):
     pad = (hi - lo) * 0.05
     for j, (t, tname) in enumerate(TYPES):
         ax = axes[i, j]
-        ax.set_xlim(lo - pad, hi + pad)
+        ax.set_xlim(lo - pad, hi + pad + (6 if y == "next_bb_morning" else 0))   # 右側留給數值標籤
         ax.set_ylim(5.6, -0.6)
         ax.axhspan(3.5, 5.6, color=BAND, lw=0, zorder=0)
         ax.grid(axis="x", color=GRID, lw=0.7, zorder=1)

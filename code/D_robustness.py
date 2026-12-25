@@ -28,7 +28,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 BASELINE = {
     "next_rhr": "today_rhr",
-    "next_bb_morning": "today_stress",
+    "next_bb_morning": "today_bb",
     "next_stress_mean": "today_stress",
 }
 TYPES = ["WALKING", "CYCLING", "INDOOR_CARDIO", "RUNNING", "STRENGTH_TRAINING"]

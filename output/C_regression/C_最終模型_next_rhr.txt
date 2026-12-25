@@ -7,8 +7,8 @@
 Dep. Variable:               next_rhr   R-squared:                       0.699
 Model:                            OLS   Adj. R-squared:                  0.681
 Method:                 Least Squares   F-statistic:                     40.24
-Date:                Mon, 21 Dec 2026   Prob (F-statistic):           3.21e-55
-Time:                        00:01:09   Log-Likelihood:                -681.97
+Date:                Fri, 25 Dec 2026   Prob (F-statistic):           3.21e-55
+Time:                        20:39:18   Log-Likelihood:                -681.97
 No. Observations:                 258   AIC:                             1394.
 Df Residuals:                     243   BIC:                             1447.
 Df Model:                          14                                         
